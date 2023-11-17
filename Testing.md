@@ -1,0 +1,23 @@
+# Testing
+
+| Test Number | Test Part  | Test Purpose                                        | Test Data                                      | Expected Outcome                                             |
+|-------------|------------|-----------------------------------------------------|------------------------------------------------|--------------------------------------------------------------|
+| 1. Movement  | a          | Test whether the player can move right              | “d” or “right” pressed                        | The player spaceship should move to the right                 |
+|             | b          | Test whether the player can move left               | “a” or “left” pressed                         | The player spaceship should move to the left                  |
+|             | c          | Test whether the player can move up                 | “w” or “up” pressed                           | The player spaceship should move up                          |
+|             | d          | Test whether the player can move down               | “s” or “down” pressed                         | The player spaceship should move down                        |
+| 2. Shooting  | a          | Test whether the player is able to shoot            | “Left click” pressed                          | The player should shoot a bullet in the direction they are looking |
+|             | b          | Test whether there is a cooldown on shooting        | “Left click” pressed                          | The player should only be able to shoot at a certain speed to make the game harder |
+|             | c          | Test whether the player can shoot whilst moving    | “Left click” pressed, “w, a, s, d”             | The player should be able to shoot while moving right, left, up, down. |
+| 3. Enemies   | a          | Test whether the enemies move down towards the bottom of the screen | null                                  | The enemies should move down the screen and disappear when reached the bottom |
+|             | b          | Test whether the enemies shoot towards the player   | null                                       | Enemies should aim towards the player's location and shoot      |
+|             | c          | Test whether the enemies' bullets harm the player   | null                                       | The enemy bullets should deal damage to the player (visible through health bar and game over screen) |
+|             | d          | Test whether the player loses if 3 enemies reach the bottom of the screen | null                            | If 3 enemies reach the bottom, the player loses                 |
+|             | e          | Test whether the waves of enemies spawn             | null                                       | When the enemies in the current wave are killed, the next wave should spawn |
+|             | f          | Test whether enemies drop boosts                    | null                                       | At random when killed, enemies have a chance to drop boosts    |
+|             | g          | Test whether enemy bullet speed and movement speed varies | null                              | Movement and bullet speed should vary between enemies         |
+|             | h          | Test if enemy spawn position is random              | null                                       | Enemies should spawn randomly                                 |
+| 4. Boosts    | a          | Test if the player can pick up boosts               | null                                       | When touching the boost, it should be removed from the world and added to the inventory or increase health/bullet speed (drop rate of boosts increased temporarily to show this) |
+|             | b          | Test if the player can use the speed boost           | “Space” pressed                              | Speed boost counter should appear in the bottom left, and when used, should decrease; player speed should increase for a set time before wearing off (drop rate of boost increased temporarily to show this) |
+|             | c          | Test if the health boost works                      | null                                       | The health boost should reset the health bar and set the player's health back to 100 (drop rate of boost increased temporarily to show this) |
+|             | d          | Test if the bullet boost works                      | null                                       | The bullet boost should increase bullet speed by 2 every time one is picked up (drop rate of boost increased temporarily to show this) |
