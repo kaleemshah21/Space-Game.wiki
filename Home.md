@@ -1,5 +1,4 @@
 Welcome to the Space-Game wiki
 
 # Game Title: Star Defender
-
-## Introduction to the Game
+### introduction to the game
