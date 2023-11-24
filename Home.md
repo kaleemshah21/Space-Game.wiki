@@ -31,3 +31,9 @@ _insert demo clip below_
 
 _Soon to be added_ 
 
+### Assignment Brief
+
+
+[CO452 PR1 Assignment Brief 2022-23.docx](https://github.com/kaleemshah21/Space-Game/files/13460061/CO452.PR1.Assignment.Brief.2022-23.docx)
+
+
