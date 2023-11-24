@@ -48,3 +48,7 @@
 |             | d                                                  | Test whether there is a sound when the player picks up boosts                                        | null                                     | There should be a sound effect played when the player picks up a boost      |
 |             | e                                                  | Test whether there is a sound when the player loses                                                  | null                                     | There should be a sound effect played when the player loses                 |
 |             | f                                                  | Test whether there is a sound in the menu                                                            | null                                     | There should be a sound effect played in the menu                           |
+
+
+All of the testing videos are in the google drive below, each video has been renamed to the test number and part:
+https://drive.google.com/drive/folders/1Cyowd_qPRv3FDAG0WIwOVzHhkWY6e-Vk?usp=sharing
