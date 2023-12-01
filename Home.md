@@ -27,7 +27,7 @@ _During development so far we've encountered the types of errors we've encounter
 
 * _We were trying to implement a health bar system into the game and when it came to testing it out though other computer systems in the group we were hit with an error where the player got hit it just it would throw an error and that was due to we were trying to create a new object for the health bar on the spaceship instead of passing it though so instead we’ve managed to change it to a pass though and everything works as intended._
 
-* _we encounter another error where the enemy had been hit from the players projectile, the explosion from the enemy ship would remain on the map till the was reset, this was due to an coding error where we called the explosion twice so to the fix this problem we ended up removing the method from the subclass that was tied to the coding for the explosion._
+* _We encounter another error where the enemy had been hit from the players projectile, the explosion from the enemy ship would remain on the map till the was reset, this was due to an coding error where we called the explosion twice so to the fix this problem we ended up removing the method from the subclass that was tied to the coding for the explosion._
 
 ### Demonstration 
 _insert demo clip below_
