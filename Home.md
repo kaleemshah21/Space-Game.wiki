@@ -60,7 +60,7 @@ Behaviors: Initializing the world, preparing game objects, managing waves, handl
 
 
 
-### Development
+### Development and Issues/Challenges faced
 _During development so far we've encountered the types of errors we've encountered so far are:_
 
 * We were trying to implement a health bar system into the game and when it came to testing it out though other computer systems in the group we were hit with an error where the player got hit it just it would throw an error and that was due to we were trying to create a new object for the health bar on the spaceship instead of passing it though so instead we’ve managed to change it to a pass though and everything works as intended.
