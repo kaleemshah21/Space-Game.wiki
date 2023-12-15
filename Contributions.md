@@ -20,3 +20,4 @@
 | Jake        | Added new sprites (spaceship, enemies, background, win and lose screen) |
 | Jake        | Added speed boost (class and interactions)                   |
 | Jake        | Added play again button (sprite, methods)                    |
+| Jake        | Added picture class (for displaying logo on screen)                   |
