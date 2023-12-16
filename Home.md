@@ -9,6 +9,18 @@ As the savior of Earth, you find yourself in the cockpit of the Avenger, a cutti
 The hum of the spaceship's engines resonates through the cabin as you brace for the imminent onslaught. The Xerion armada approaches, darkening the cosmic horizon. Your mission is clear: defend Earth and obliterate the enemy forces before they breach the planet's defenses.
 With a deep breath, you engage the thrusters, and the Avenger propels forward into the heart of the galactic warzone. The fate of Earth rests on your shoulders. Will you emerge as the Earth’s Guardian, ensuring the survival of your home, or will the relentless onslaught prove too formidable, spelling doom for Earth? The battle for the cosmos begins now.
 
+### Design
+
+| Diagram Type        | Diagram                                                                                         |
+|---------------------|-------------------------------------------------------------------------------------------------|
+| Uml Diagram (main classes)         | <img src="" alt="Uml Diagram" width="200" height="200" />                           |
+| Pie Chart           | <img src="" alt="" width="200" height="200" />                           |
+| Bar Chart           | <img src="" alt="" width="200" height="200" />                           |
+| Network Diagram     | <img src="" alt="" width="200" height="200" />               |
+| UML Class Diagram   | <img src="" alt="" width="200" height="200" />           |
+
+
+
 ### Design Considerations
 * Before developing the game, one of the major considerations was how to make the game harder and harder as the player continues eliminating the enemies, the solution we came up with for this was to add a wave feature which would add additional enemies per wave when the previous wave was defeated, there are methods which set the enemy health and speed which can also increase the difficulty further into the waves.
 
