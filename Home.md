@@ -13,7 +13,7 @@ With a deep breath, you engage the thrusters, and the Avenger propels forward in
 
 | Diagram Type        | Diagram                                                                                         |
 |---------------------|-------------------------------------------------------------------------------------------------|
-| Uml Diagram (main classes)         | <img src="" alt="Uml Diagram" width="200" height="200" />                           |
+| Uml Diagram (main classes)         | <img src="https://github.com/kaleemshah21/Space-Game/blob/main/images/diagrams/Main%20Uml.png" alt="Uml Diagram" width="200" height="200" />                           |
 | Pie Chart           | <img src="" alt="" width="200" height="200" />                           |
 | Bar Chart           | <img src="" alt="" width="200" height="200" />                           |
 | Network Diagram     | <img src="" alt="" width="200" height="200" />               |
