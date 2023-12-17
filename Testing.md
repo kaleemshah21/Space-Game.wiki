@@ -53,11 +53,7 @@
 
 | Test Number | Test Part                                          | Video |
 |-------------|----------------------------------------------------|-------|
-| 1. Movement  | a                                                 | 
-
-https://github.com/kaleemshah21/Space-Game/assets/80137233/dae85244-0874-48f1-9e95-c48f7556c7c1
-
- |
+| 1. Movement  | a                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/dae85244-0874-48f1-9e95-c48f7556c7c1 |
 |             | b                                                 | [Video Link] |
 |             | c                                                 | [Video Link] |
 |             | d                                                 | [Video Link] |
