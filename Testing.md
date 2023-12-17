@@ -50,5 +50,62 @@
 |             | f                                                  | Test whether there is a sound in the menu                                                            | null                                     | There should be a sound effect played in the menu                           |
 
 
+
+| Test Number | Test Part                                          | Video |
+|-------------|----------------------------------------------------|-------|
+| 1. Movement  | a                                                 | 
+
+https://github.com/kaleemshah21/Space-Game/assets/80137233/dae85244-0874-48f1-9e95-c48f7556c7c1
+
+ |
+|             | b                                                 | [Video Link] |
+|             | c                                                 | [Video Link] |
+|             | d                                                 | [Video Link] |
+| 2. Shooting  | a                                                 | [Video Link] |
+|             | b                                                 | [Video Link] |
+|             | c                                                 | [Video Link] |
+|             | d                                                 | [Video Link] |
+|             | e                                                 | [Video Link] |
+|             | f                                                 | [Video Link] |
+|             | g                                                 | [Video Link] |
+| 3. Enemies   | a                                                 | [Video Link] |
+|             | b                                                 | [Video Link] |
+|             | c                                                 | [Video Link] |
+|             | d                                                 | [Video Link] |
+|             | e                                                 | [Video Link] |
+|             | f                                                 | [Video Link] |
+|             | g                                                 | [Video Link] |
+|             | h                                                 | [Video Link] |
+|             | i                                                 | [Video Link] |
+| 4. Boosts    | a                                                 | [Video Link] |
+|             | b                                                 | [Video Link] |
+|             | c                                                 | [Video Link] |
+|             | d                                                 | [Video Link] |
+| 5. Win/Lose  | a                                                 | [Video Link] |
+|             | b                                                 | [Video Link] |
+|             | c                                                 | [Video Link] |
+| 6. Health bar| a                                                 | [Video Link] |
+|             | b                                                 | [Video Link] |
+|             | c                                                 | [Video Link] |
+| 7. On-Screen-Text | a                                        | [Video Link] |
+|             | b                                                 | [Video Link] |
+|             | c                                                 | [Video Link] |
+| 8. Buttons   | a                                                 | [Video Link] |
+|             | b                                                 | [Video Link] |
+|             | c                                                 | [Video Link] |
+|             | d                                                 | [Video Link] |
+| 9. Menu      | a                                                 | [Video Link] |
+|             | b                                                 | [Video Link] |
+|             | c                                                 | [Video Link] |
+|             | d                                                 | [Video Link] |
+|             | e                                                 | [Video Link] |
+| 10. Sounds   | a                                                 | [Video Link] |
+|              | b                                                 | [Video Link] |
+|              | c                                                 | [Video Link] |
+|              | d                                                 | [Video Link] |
+|              | e                                                 | [Video Link] |
+|              | f                                                 | [Video Link] |
+
+
 All of the testing videos are in the google drive below, each video has been renamed to the test number and part:
 https://drive.google.com/drive/folders/1FV1vAs5JiaSVhnu2D3_PwDi9tctedFu1?usp=sharing
