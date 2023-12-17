@@ -1,10 +1,6 @@
 | Test Number | Test Part                                          | Test Purpose                                                                                         | Test Data                                | Expected Outcome                                                             |
 |-------------|----------------------------------------------------|-------------------------------------------------------------------------------------------------------|------------------------------------------|-----------------------------------------------------------------------------|
-| 1. Movement https://github.com/kaleemshah21/Space-Game/blob/ma
-
-https://github.com/kaleemshah21/Space-Game/assets/80137233/f56e1266-b0fd-4a15-b127-ef2ce67b00a7
-
-in/videos/Test%201a%201b%201c%201d.mp4  | a                                                  | Test whether the player can move right                                                               | “d” or “right” pressed                   | The player spaceship should move to the right                              |
+| 1. Movement   | a                                                  | Test whether the player can move right                                                               | “d” or “right” pressed                   | The player spaceship should move to the right                              |
 |             | b                                                  | Test whether the player can move left                                                                | “a” or “left” pressed                    | The player spaceship should move to the left                               |
 |             | c                                                  | Test whether the player can move up                                                                  | “w” or “up” pressed                      | The player spaceship should move up                                       |
 |             | d                                                  | Test whether the player can move down                                                                | “s” or “down” pressed                    | The player spaceship should move down                                     |
