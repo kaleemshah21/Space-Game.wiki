@@ -54,17 +54,17 @@
 | Test Number | Test Part                                          | Video |
 |-------------|----------------------------------------------------|-------|
 | 1. Movement  | a                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/dae85244-0874-48f1-9e95-c48f7556c7c1 |
-|             | b                                                 | [Video Link] |
-|             | c                                                 | [Video Link] |
-|             | d                                                 | [Video Link] |
-| 2. Shooting  | a                                                 | [Video Link] |
-|             | b                                                 | [Video Link] |
-|             | c                                                 | [Video Link] |
-|             | d                                                 | [Video Link] |
-|             | e                                                 | [Video Link] |
-|             | f                                                 | [Video Link] |
-|             | g                                                 | [Video Link] |
-| 3. Enemies   | a                                                 | [Video Link] |
+|             | b                                                 | (https://github.com/kaleemshah21/Space-Game/assets/80137233/dae85244-0874-48f1-9e95-c48f7556c7c1) |
+|             | c                                                 | (https://github.com/kaleemshah21/Space-Game/assets/80137233/dae85244-0874-48f1-9e95-c48f7556c7c1) |
+|             | d                                                 | (https://github.com/kaleemshah21/Space-Game/assets/80137233/dae85244-0874-48f1-9e95-c48f7556c7c1) |
+| 2. Shooting  | a                                                 |https://github.com/kaleemshah21/Space-Game/assets/80137233/48a5a605-1e16-4ac1-aef9-7649b982cea9  |
+|             | b                                                 | (https://github.com/kaleemshah21/Space-Game/assets/80137233/48a5a605-1e16-4ac1-aef9-7649b982cea9) |
+|             | c                                                 | (https://github.com/kaleemshah21/Space-Game/assets/80137233/48a5a605-1e16-4ac1-aef9-7649b982cea9) |
+|             | d                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/6ae7c92b-55b6-4b6c-a890-8ced8b596a96 |
+|             | e                                                 | (https://github.com/kaleemshah21/Space-Game/assets/80137233/6ae7c92b-55b6-4b6c-a890-8ced8b596a96) |
+|             | f                                                 | (https://github.com/kaleemshah21/Space-Game/assets/80137233/6ae7c92b-55b6-4b6c-a890-8ced8b596a96) |
+|             | g                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/e6630ac9-2828-46aa-b662-79636c842d4d |
+| 3. Enemies   | a                                                 ||
 |             | b                                                 | [Video Link] |
 |             | c                                                 | [Video Link] |
 |             | d                                                 | [Video Link] |
