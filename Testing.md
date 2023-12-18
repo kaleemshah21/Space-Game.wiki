@@ -49,7 +49,7 @@
 |             | e                                                  | Test whether there is a sound when the player loses                                                  | null                                     | There should be a sound effect played when the player loses                 |
 |             | f                                                  | Test whether there is a sound in the menu                                                            | null                                     | There should be a sound effect played in the menu                           |
 
-
+Testing videos were done throughout development, so some things will have changed through to the later videos, all the tests are still valid
 
 | Test Number | Test Part                                          | Video |
 |-------------|----------------------------------------------------|-------|
