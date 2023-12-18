@@ -54,53 +54,52 @@
 | Test Number | Test Part                                          | Video |
 |-------------|----------------------------------------------------|-------|
 | 1. Movement  | a                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/dae85244-0874-48f1-9e95-c48f7556c7c1 |
-|             | b                                                 | (https://github.com/kaleemshah21/Space-Game/assets/80137233/dae85244-0874-48f1-9e95-c48f7556c7c1) |
-|             | c                                                 | (https://github.com/kaleemshah21/Space-Game/assets/80137233/dae85244-0874-48f1-9e95-c48f7556c7c1) |
-|             | d                                                 | (https://github.com/kaleemshah21/Space-Game/assets/80137233/dae85244-0874-48f1-9e95-c48f7556c7c1) |
+|             | b                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/dae85244-0874-48f1-9e95-c48f7556c7c1 (same as above)|
+|             | c                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/dae85244-0874-48f1-9e95-c48f7556c7c1(same as above) |
+|             | d                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/dae85244-0874-48f1-9e95-c48f7556c7c1 (same as above)|
 | 2. Shooting  | a                                                 |https://github.com/kaleemshah21/Space-Game/assets/80137233/48a5a605-1e16-4ac1-aef9-7649b982cea9  |
-|             | b                                                 | (https://github.com/kaleemshah21/Space-Game/assets/80137233/48a5a605-1e16-4ac1-aef9-7649b982cea9) |
-|             | c                                                 | (https://github.com/kaleemshah21/Space-Game/assets/80137233/48a5a605-1e16-4ac1-aef9-7649b982cea9) |
+|             | b                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/48a5a605-1e16-4ac1-aef9-7649b982cea9 (same as above)|
+|             | c                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/48a5a605-1e16-4ac1-aef9-7649b982cea9 (same as above)|
 |             | d                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/6ae7c92b-55b6-4b6c-a890-8ced8b596a96 |
-|             | e                                                 | (https://github.com/kaleemshah21/Space-Game/assets/80137233/6ae7c92b-55b6-4b6c-a890-8ced8b596a96) |
-|             | f                                                 | (https://github.com/kaleemshah21/Space-Game/assets/80137233/6ae7c92b-55b6-4b6c-a890-8ced8b596a96) |
+|             | e                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/6ae7c92b-55b6-4b6c-a890-8ced8b596a96 (same as above)|
+|             | f                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/6ae7c92b-55b6-4b6c-a890-8ced8b596a96 (same as above)|
 |             | g                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/e6630ac9-2828-46aa-b662-79636c842d4d |
-| 3. Enemies   | a                                                 ||
-|             | b                                                 | [Video Link] |
-|             | c                                                 | [Video Link] |
-|             | d                                                 | [Video Link] |
-|             | e                                                 | [Video Link] |
-|             | f                                                 | [Video Link] |
-|             | g                                                 | [Video Link] |
-|             | h                                                 | [Video Link] |
-|             | i                                                 | [Video Link] |
-| 4. Boosts    | a                                                 | [Video Link] |
-|             | b                                                 | [Video Link] |
-|             | c                                                 | [Video Link] |
-|             | d                                                 | [Video Link] |
-| 5. Win/Lose  | a                                                 | [Video Link] |
-|             | b                                                 | [Video Link] |
-|             | c                                                 | [Video Link] |
-| 6. Health bar| a                                                 | [Video Link] |
-|             | b                                                 | [Video Link] |
-|             | c                                                 | [Video Link] |
-| 7. On-Screen-Text | a                                        | [Video Link] |
-|             | b                                                 | [Video Link] |
-|             | c                                                 | [Video Link] |
-| 8. Buttons   | a                                                 | [Video Link] |
-|             | b                                                 | [Video Link] |
-|             | c                                                 | [Video Link] |
-|             | d                                                 | [Video Link] |
-| 9. Menu      | a                                                 | [Video Link] |
-|             | b                                                 | [Video Link] |
-|             | c                                                 | [Video Link] |
-|             | d                                                 | [Video Link] |
-|             | e                                                 | [Video Link] |
-| 10. Sounds   | a                                                 | [Video Link] |
-|              | b                                                 | [Video Link] |
-|              | c                                                 | [Video Link] |
-|              | d                                                 | [Video Link] |
-|              | e                                                 | [Video Link] |
-|              | f                                                 | [Video Link] |
+| 3. Enemies   | a                                                 |https://github.com/kaleemshah21/Space-Game/assets/80137233/e87e6d09-fbfc-45ed-bd24-a55ebc4acdea|             | b                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/e87e6d09-fbfc-45ed-bd24-a55ebc4acdea (same as above)|
+|             | c                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/e87e6d09-fbfc-45ed-bd24-a55ebc4acdea (same as above)|
+|             | d                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/95b1210e-aac6-4bb8-886d-3b42b7e096dd |
+|             | e                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/95b1210e-aac6-4bb8-886d-3b42b7e096dd (same as above) |
+|             | f                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/95b1210e-aac6-4bb8-886d-3b42b7e096dd (same as above) |
+|             | g                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/95b1210e-aac6-4bb8-886d-3b42b7e096dd (same as above) |
+|             | h                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/95b1210e-aac6-4bb8-886d-3b42b7e096dd (same as above) |
+|             | i                                                 |https://github.com/kaleemshah21/Space-Game/assets/80137233/ceff08ef-d725-408f-970e-82e1cd771544 |
+| 4. Boosts    | a                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/a2e68b40-bd5c-4114-8a3e-630fa6c8cd8d |
+|             | b                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/b8cc1a70-3ad9-478d-8bf5-02e046e407e7 |
+|             | c                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/c77a3c9c-8504-428a-b076-fb980a9a1cef |
+|             | d                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/d9841e9a-eb55-44fd-8ff8-d53f56aac196 |
+| 5. Win/Lose  | a                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/aabb383a-a5bf-46a0-898d-11f9f680a2d6 |
+|             | b                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/0fcd4267-7f19-4b86-9260-4840607bd203 (same as above) |
+|             | c                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/60764a17-40ea-4a0a-9f52-b0e125c50fee |
+| 6. Health bar| a                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/311b561e-0955-4026-88a6-c0f662fed2b3 |
+|             | b                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/3ab6a2f0-0917-41a3-99d9-b3d1e8733126 (same as above)|
+|            | c                                                    | https://github.com/kaleemshah21/Space-Game/assets/80137233/54cfc229-d8eb-47c0-a7d3-88a306903ac0 (same as above)|
+| 7. On-Screen-Text | a                                        | https://github.com/kaleemshah21/Space-Game/assets/80137233/b7ccbc26-9171-4d30-8152-f276b2a2d3eb |
+|             | b                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/b7ccbc26-9171-4d30-8152-f276b2a2d3eb (same as above) |
+|             | c                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/b7ccbc26-9171-4d30-8152-f276b2a2d3eb (same as above) |
+| 8. Buttons   | a                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/733ef18e-25f2-4fa7-a3a5-528d24527bd6 |
+|             | b                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/733ef18e-25f2-4fa7-a3a5-528d24527bd6 (same as above)|
+|             | c                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/733ef18e-25f2-4fa7-a3a5-528d24527bd6 (same as above)|
+|             | d                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/733ef18e-25f2-4fa7-a3a5-528d24527bd6 (same as above)|
+| 9. Menu      | a                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/b36569dc-f7ed-4c9e-82a2-7bde8562678c |
+|             | b                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/b36569dc-f7ed-4c9e-82a2-7bde8562678c (same as above)|
+|             | c                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/b36569dc-f7ed-4c9e-82a2-7bde8562678c (same as above)|
+|             | d                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/b36569dc-f7ed-4c9e-82a2-7bde8562678c (same as above)|
+|             | e                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/b36569dc-f7ed-4c9e-82a2-7bde8562678c (same as above)|
+| 10. Sounds   | a                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/1cf2e1bf-444d-4289-ad9b-b79be992d2e2 |
+|              | b                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/1cf2e1bf-444d-4289-ad9b-b79be992d2e2 (same as above)|
+|              | c                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/1cf2e1bf-444d-4289-ad9b-b79be992d2e2 (same as above)|
+|              | d                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/1cf2e1bf-444d-4289-ad9b-b79be992d2e2 (same as above)|
+|              | e                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/1cf2e1bf-444d-4289-ad9b-b79be992d2e2 (same as above)|
+|              | f                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/1cf2e1bf-444d-4289-ad9b-b79be992d2e2 (same as above)|
 
 
 All of the testing videos are in the google drive below, each video has been renamed to the test number and part:
