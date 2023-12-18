@@ -90,7 +90,10 @@ _During development so far we've encountered the types of errors we've encounter
 ### Demonstration 
 
 _insert demo clip below_
-(Kaleeem needs to share clip with Jake to post here)
+
+https://github.com/kaleemshah21/Space-Game/assets/80137233/9e8eb54b-2f06-41ca-b53d-e19592395c3c
+
+
 
 ### Evaluation
 
