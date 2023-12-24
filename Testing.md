@@ -48,6 +48,8 @@
 |             | d                                                  | Test whether there is a sound when the player picks up boosts                                        | null                                     | There should be a sound effect played when the player picks up a boost      |
 |             | e                                                  | Test whether there is a sound when the player loses                                                  | null                                     | There should be a sound effect played when the player loses                 |
 |             | f                                                  | Test whether there is a sound in the menu                                                            | null                                     | There should be a sound effect played in the menu                           |
+| 11. Extra addons | a    | Test whether the boss enemy spawns | null | When all the waves are defeated, the boss should spawn |
+|             | b         | Test whether the boss works correctly | null | The boss should shoot faster, be bigger, the bullets shouldn't be destroyed if hit by a player bullet. |
 
 Testing videos were done throughout development, so some things will have changed through to the later videos, all the tests are still valid
 
