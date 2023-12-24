@@ -102,6 +102,8 @@ Testing videos were done throughout development, so some things will have change
 |              | d                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/1cf2e1bf-444d-4289-ad9b-b79be992d2e2 (same as above)|
 |              | e                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/1cf2e1bf-444d-4289-ad9b-b79be992d2e2 (same as above)|
 |              | f                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/1cf2e1bf-444d-4289-ad9b-b79be992d2e2 (same as above)|
+| 11. Extra Addons   | a                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/34638c1a-545b-4b46-a3fd-74f00c5d8196 |
+|              | b                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/34638c1a-545b-4b46-a3fd-74f00c5d8196 (same as above)|
 
 
 All of the testing videos are in the google drive below, each video has been renamed to the test number and part:
