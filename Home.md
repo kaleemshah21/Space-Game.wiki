@@ -93,7 +93,6 @@ the mouse and key overlay, isnt included in the game, it is used just to show th
 
 
 
-https://github.com/kaleemshah21/Space-Game/assets/80137233/aa95894e-805d-4c70-a132-00cc30caa364
 
 
 https://github.com/kaleemshah21/Space-Game/assets/80137233/11a7c562-e6bd-42d1-822d-f38609ca009b
