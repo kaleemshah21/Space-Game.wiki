@@ -9,6 +9,7 @@
 | Kaleem      | Enemy wave collision                                         |
 | Kaleem      | Made code efficient (smaller more specific methods)          |
 | Kaleem      | Added win and lose screen upon win or death                  |
+| Kaleem      | added Boss enemy                                             |
 | Husnain     | Added health boost (class and collision)                     |
 | Husnain     | Added health bar (class, show on screen, update)             |
 | Husnain     | Minor fixes (bugs)                                           |
