@@ -101,7 +101,9 @@ https://github.com/kaleemshah21/Space-Game/assets/80137233/11a7c562-e6bd-42d1-82
 ### Presentation
 In the presentation below, the demo video has been removed to lower file size in order to upload, the demo video used in the slide is above
 
-[Star Defender New.pptx](https://github.com/kaleemshah21/Space-Game/files/13981924/Star.Defender.New.pptx)
+
+[Star Defender New.pptx](https://github.com/kaleemshah21/Space-Game/files/13981971/Star.Defender.New.pptx)
+
 
 
 
