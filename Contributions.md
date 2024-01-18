@@ -12,6 +12,7 @@
 | Kaleem      | added Boss enemy                                             |
 | Kaleem      | presentation content                                         |
 | Kaleem    | wiki Design section                                          |
+| Kaleem    | testing                                         |
 | Husnain     | Added health boost (class and collision)                     |
 | Husnain     | Added health bar (class, show on screen, update)             |
 | Husnain     | Minor fixes (bugs)                                           |
