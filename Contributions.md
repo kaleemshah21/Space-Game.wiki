@@ -21,6 +21,7 @@
 | Husnain     | Added on screen speed boost inventory count                  |
 | Husnain      | presentation content                                         |
 | Husnain      | wiki Design section                                       |
+| Husnain      | wiki issues faced                                       |
 | Jake        | Added sounds (shooting, dying, backing track, boost sound)    |
 | Jake        | Added bullet speed boost (class and interactions)            |
 | Jake        | Added new sprites (spaceship, enemies, background, win and lose screen) |
