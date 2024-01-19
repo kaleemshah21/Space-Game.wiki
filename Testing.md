@@ -106,5 +106,3 @@ Testing videos were done throughout development, so some things will have change
 |              | b                                                 | https://github.com/kaleemshah21/Space-Game/assets/80137233/34638c1a-545b-4b46-a3fd-74f00c5d8196 (same as above)|
 
 
-All of the testing videos are in the google drive below, each video has been renamed to the test number and part:
-https://drive.google.com/drive/folders/1FV1vAs5JiaSVhnu2D3_PwDi9tctedFu1?usp=sharing
